@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ambar">#FFE5A3</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="borde">#BFCFC4</color>
+    <color name="cobre">#693C18</color>
+    <color name="fondo">#F8F5EC</color>
+    <color name="indigo">#116657</color>
+    <color name="lavanda">#DDECE4</color>
+    <color name="noche">#123B37</color>
+    <color name="secundario">#4D615B</color>
+    <color name="tinta">#19332F</color>
+    <string name="firebase_clave_web" translatable="false"/>
+    <string name="url_api" translatable="false">https://aulacursos-api.vercel.app/api/promocion</string>
+    <string name="url_firebase" translatable="false">https://aulacursos-30274-default-rtdb.firebaseio.com/aviso.json</string>
+    <style name="TemaAula" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/indigo</item>
+        <item name="android:statusBarColor">@color/noche</item>
+        <item name="android:navigationBarColor">@color/noche</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+</resources>

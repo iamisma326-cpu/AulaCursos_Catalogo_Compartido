@@ -1,0 +1,7 @@
+<resources>
+  <!-- URL completa: https://TU-BASE.../aviso.json -->
+  <string name="url_firebase" translatable="false">https://aulacursos-30274-default-rtdb.firebaseio.com/aviso.json</string>
+  <!-- URL completa: https://TU-PROYECTO.vercel.app/api/promocion -->
+  <string name="url_api" translatable="false">https://aulacursos-api.vercel.app/api/promocion</string>
+    <string name="firebase_clave_web" translatable="false"></string>
+</resources>

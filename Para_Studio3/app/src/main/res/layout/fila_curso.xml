@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="10dp" android:background="@drawable/tarjeta" android:padding="12dp">
+    <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@+id/portada" android:importantForAccessibility="no" android:layout_width="68dp" android:layout_height="68dp"/>
+        <LinearLayout android:orientation="vertical" android:paddingLeft="12dp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content">
+            <TextView android:id="@+id/categoria" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/indigo" android:textStyle="bold" android:textSize="13sp"/>
+            <TextView android:id="@+id/nombreCurso" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="serif" android:textStyle="bold" android:textColor="@color/tinta" android:textSize="21sp"/>
+            <TextView android:id="@+id/infoCurso" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/secundario" android:textSize="14sp"/>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/distintivo" android:visibility="gone" android:background="@drawable/etiqueta" android:padding="5dp" android:layout_marginTop="5dp" android:textColor="@color/cobre" android:text="Selección de la semana" android:textSize="12sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <LinearLayout android:gravity="center_vertical" android:layout_marginTop="6dp" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@+id/precioCurso" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="18sp" android:textColor="@color/tinta"/>
+        <Button android:id="@+id/accionCurso" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp" android:paddingLeft="16dp" android:paddingRight="16dp" android:backgroundTint="@null" android:background="@drawable/boton_suave" android:textColor="@color/indigo" android:text="Ver curso" android:textAllCaps="false"/>
+    </LinearLayout>
+</LinearLayout>

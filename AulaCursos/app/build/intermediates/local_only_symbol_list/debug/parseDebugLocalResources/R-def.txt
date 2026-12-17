@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+color ambar
+color blanco
+color borde
+color cobre
+color fondo
+color indigo
+color lavanda
+color noche
+color secundario
+color tinta
+drawable boton_primario
+drawable boton_suave
+drawable cabecera
+drawable etiqueta
+drawable portada_codigo
+drawable portada_diseno
+drawable portada_hojas
+drawable tarjeta
+id accionCurso
+id categoria
+id contenido
+id distintivo
+id infoCurso
+id marca
+id nombreCurso
+id portada
+id precioCurso
+id scroll
+id titulo
+layout fila_curso
+layout principal
+string firebase_clave_web
+string url_api
+string url_firebase
+style TemaAula

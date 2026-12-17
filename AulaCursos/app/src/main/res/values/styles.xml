@@ -1,0 +1,8 @@
+<resources>
+    <style name="TemaAula" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/indigo</item>
+        <item name="android:statusBarColor">@color/noche</item>
+        <item name="android:navigationBarColor">@color/noche</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+</resources>

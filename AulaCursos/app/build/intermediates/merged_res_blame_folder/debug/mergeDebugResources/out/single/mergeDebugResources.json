@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "pe.aulacursos.app-debug-58:/drawable_tarjeta.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/drawable/tarjeta.xml"
+    },
+    {
+        "merged": "pe.aulacursos.app-debug-58:/drawable_cabecera.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/drawable/cabecera.xml"
+    },
+    {
+        "merged": "pe.aulacursos.app-debug-58:/layout_fila_curso.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/layout/fila_curso.xml"
+    },
+    {
+        "merged": "pe.aulacursos.app-debug-58:/drawable_boton_primario.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/drawable/boton_primario.xml"
+    },
+    {
+        "merged": "pe.aulacursos.app-debug-58:/layout_principal.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/layout/principal.xml"
+    },
+    {
+        "merged": "pe.aulacursos.app-debug-58:/drawable_portada_hojas.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/drawable/portada_hojas.xml"
+    },
+    {
+        "merged": "pe.aulacursos.app-debug-58:/drawable_etiqueta.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/drawable/etiqueta.xml"
+    },
+    {
+        "merged": "pe.aulacursos.app-debug-58:/drawable_portada_codigo.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/drawable/portada_codigo.xml"
+    },
+    {
+        "merged": "pe.aulacursos.app-debug-58:/drawable_boton_suave.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/drawable/boton_suave.xml"
+    },
+    {
+        "merged": "pe.aulacursos.app-debug-58:/drawable_portada_diseno.xml.flat",
+        "source": "pe.aulacursos.app-main-60:/drawable/portada_diseno.xml"
+    }
+]

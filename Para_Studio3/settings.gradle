@@ -1,0 +1,2 @@
+rootProject.name = 'AulaCursos'
+include ':app'

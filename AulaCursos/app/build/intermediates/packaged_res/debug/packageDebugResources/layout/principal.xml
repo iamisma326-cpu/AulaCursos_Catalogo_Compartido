@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/fondo">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/cabecera" android:paddingLeft="20dp" android:paddingRight="20dp" android:paddingTop="10dp" android:paddingBottom="12dp">
+  <TextView android:id="@+id/marca" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AulaCursos" android:textStyle="bold" android:letterSpacing="0.06" android:textSize="15sp" android:textColor="@color/ambar"/>
+  <TextView android:id="@+id/titulo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1dp" android:fontFamily="serif" android:textSize="27sp" android:textStyle="bold" android:textColor="@color/blanco"/>
+ </LinearLayout>
+ <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+  <LinearLayout android:id="@+id/contenido" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:focusableInTouchMode="true" android:padding="12dp"/>
+ </ScrollView>
+</LinearLayout>

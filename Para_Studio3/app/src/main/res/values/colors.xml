@@ -1,0 +1,12 @@
+<resources>
+    <color name="noche">#123B37</color>
+    <color name="indigo">#116657</color>
+    <color name="lavanda">#DDECE4</color>
+    <color name="fondo">#F8F5EC</color>
+    <color name="tinta">#19332F</color>
+    <color name="secundario">#4D615B</color>
+    <color name="borde">#BFCFC4</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="ambar">#FFE5A3</color>
+    <color name="cobre">#693C18</color>
+</resources>
